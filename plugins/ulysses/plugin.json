@@ -1,0 +1,56 @@
+{
+  "id": "ulysses",
+  "name": "Ulysses",
+  "version": "1.0.0",
+  "description": "Open your Ulysses library, create a new sheet, search writing, or reopen recent sheets.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:UlyssesMac",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "ulysses",
+      "title": "Ulysses",
+      "aliases": ["writing", "sheets"],
+      "subtitle": "Write and search sheets in Ulysses",
+      "icon": "app:UlyssesMac",
+      "placeholder": "Choose a Ulysses action…",
+      "subActions": [
+        {
+          "id": "open-library",
+          "title": "Open Library",
+          "subtitle": "Show all sheets in Ulysses",
+          "aliases": ["all", "library", "open"],
+          "icon": "sf:books.vertical.fill",
+          "urlTemplate": "ulysses://x-callback-url/open-all"
+        },
+        {
+          "id": "new-sheet",
+          "title": "New Sheet",
+          "subtitle": "Create a new sheet in Ulysses",
+          "aliases": ["create", "new", "write"],
+          "icon": "sf:square.and.pencil",
+          "acceptsFreeText": true,
+          "urlTemplate": "ulysses://x-callback-url/new-sheet?text={query}"
+        },
+        {
+          "id": "search",
+          "title": "Search",
+          "subtitle": "Search your Ulysses library",
+          "aliases": ["find"],
+          "icon": "sf:magnifyingglass",
+          "acceptsFreeText": true,
+          "urlTemplate": "ulysses://x-callback-url/search?query={query}"
+        },
+        {
+          "id": "recent",
+          "title": "Recent Sheets",
+          "subtitle": "Open recently edited sheets",
+          "aliases": ["last", "history"],
+          "icon": "sf:clock",
+          "urlTemplate": "ulysses://x-callback-url/open-recent"
+        }
+      ]
+    }
+  ]
+}

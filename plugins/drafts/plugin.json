@@ -1,0 +1,64 @@
+{
+  "id": "drafts",
+  "name": "Drafts",
+  "version": "1.0.0",
+  "description": "Open Drafts, quickly create a new draft, search notes, or jump to Inbox and Flagged.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:Drafts",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "drafts",
+      "title": "Drafts",
+      "aliases": ["scratchpad", "capture"],
+      "subtitle": "Quick capture and search in Drafts",
+      "icon": "app:Drafts",
+      "placeholder": "Choose a Drafts action…",
+      "subActions": [
+        {
+          "id": "open",
+          "title": "Open Drafts",
+          "subtitle": "Launch Drafts",
+          "aliases": ["app"],
+          "icon": "app:Drafts",
+          "urlTemplate": "drafts://"
+        },
+        {
+          "id": "create",
+          "title": "Create Draft",
+          "subtitle": "Capture a new draft immediately",
+          "aliases": ["new", "add", "capture"],
+          "icon": "sf:square.and.pencil",
+          "acceptsFreeText": true,
+          "urlTemplate": "drafts://x-callback-url/create?text={query}"
+        },
+        {
+          "id": "search",
+          "title": "Search",
+          "subtitle": "Search all drafts",
+          "aliases": ["find"],
+          "icon": "sf:magnifyingglass",
+          "acceptsFreeText": true,
+          "urlTemplate": "drafts://x-callback-url/search?query={query}"
+        },
+        {
+          "id": "inbox",
+          "title": "Inbox",
+          "subtitle": "Open the Drafts Inbox",
+          "aliases": ["in"],
+          "icon": "sf:tray.fill",
+          "urlTemplate": "drafts://x-callback-url/open?folder=inbox"
+        },
+        {
+          "id": "flagged",
+          "title": "Flagged",
+          "subtitle": "Open flagged drafts",
+          "aliases": ["starred"],
+          "icon": "sf:flag.fill",
+          "urlTemplate": "drafts://x-callback-url/open?folder=flagged"
+        }
+      ]
+    }
+  ]
+}

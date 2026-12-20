@@ -1,0 +1,62 @@
+{
+  "id": "reminders",
+  "name": "Reminders",
+  "version": "1.0.0",
+  "description": "Jump straight to Reminders, Today, Scheduled, Flagged, or All lists in Apple Reminders.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:Reminders",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "reminders",
+      "title": "Reminders",
+      "aliases": ["remind", "todo", "tasks"],
+      "subtitle": "Open smart lists in Apple Reminders",
+      "icon": "app:Reminders",
+      "placeholder": "Choose a Reminders list…",
+      "subActions": [
+        {
+          "id": "open",
+          "title": "Reminders",
+          "subtitle": "Open Apple Reminders",
+          "aliases": ["app", "open"],
+          "icon": "app:Reminders",
+          "urlTemplate": "x-apple-reminderkit://"
+        },
+        {
+          "id": "today",
+          "title": "Today",
+          "subtitle": "Open today's reminders",
+          "aliases": ["daily"],
+          "icon": "sf:calendar",
+          "urlTemplate": "x-apple-reminderkit://REMCDReminder/today"
+        },
+        {
+          "id": "scheduled",
+          "title": "Scheduled",
+          "subtitle": "Open scheduled reminders",
+          "aliases": ["upcoming", "schedule"],
+          "icon": "sf:calendar.badge.clock",
+          "urlTemplate": "x-apple-reminderkit://REMCDReminder/scheduled"
+        },
+        {
+          "id": "flagged",
+          "title": "Flagged",
+          "subtitle": "Open flagged reminders",
+          "aliases": ["important", "flag"],
+          "icon": "sf:flag.fill",
+          "urlTemplate": "x-apple-reminderkit://REMCDReminder/flagged"
+        },
+        {
+          "id": "all",
+          "title": "All Reminders",
+          "subtitle": "View every reminder",
+          "aliases": ["everything"],
+          "icon": "sf:tray.full.fill",
+          "urlTemplate": "x-apple-reminderkit://REMCDReminder/all"
+        }
+      ]
+    }
+  ]
+}

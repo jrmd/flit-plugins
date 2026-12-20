@@ -1,0 +1,117 @@
+{
+  "id": "obsidian",
+  "name": "Obsidian",
+  "version": "1.0.0",
+  "description": "Search Markdown notes with live preview, open today's Daily Note, create notes with a native form, and jump straight to your vault.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:Obsidian",
+  "entry": "main.js",
+  "permissions": [
+    "url:open",
+    "file:open",
+    "clipboard:write",
+    "fs:read:$vaultPath",
+    "fs:write:$vaultPath"
+  ],
+  "settings": [
+    {
+      "key": "vaultPath",
+      "label": "Vault Folder",
+      "type": "folder",
+      "required": true,
+      "placeholder": "/Users/you/Documents/MyVault",
+      "helpText": "Absolute path to your local Obsidian vault directory."
+    },
+    {
+      "key": "vaultName",
+      "label": "Vault Name",
+      "type": "string",
+      "required": false,
+      "placeholder": "MyVault",
+      "helpText": "Optional vault name used in obsidian:// links. Defaults to the folder name."
+    },
+    {
+      "key": "dailyFolder",
+      "label": "Daily Notes Folder",
+      "type": "string",
+      "required": false,
+      "defaultValue": "Daily Notes",
+      "placeholder": "Daily Notes",
+      "helpText": "Subfolder inside your vault where daily notes (YYYY-MM-DD.md) are stored."
+    }
+  ],
+  "actions": [
+    {
+      "id": "obsidian",
+      "title": "Obsidian",
+      "aliases": ["obs", "vault", "notes"],
+      "subtitle": "Search notes, Daily Note, and create Markdown notes",
+      "icon": "app:Obsidian",
+      "placeholder": "Choose an Obsidian action…",
+      "subActions": [
+        {
+          "id": "daily-note",
+          "title": "Daily Note",
+          "subtitle": "Open or create today's daily note in Obsidian",
+          "aliases": ["daily", "today", "journal"],
+          "icon": "sf:calendar",
+          "promoteToRoot": true
+        },
+        {
+          "id": "search-notes",
+          "title": "Search Notes",
+          "subtitle": "Fuzzy search Markdown notes with live preview",
+          "aliases": ["search", "find", "notes"],
+          "icon": "sf:magnifyingglass",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "new-note",
+          "title": "New Note",
+          "subtitle": "Create a new Markdown note in your vault",
+          "aliases": ["new", "create", "note"],
+          "icon": "sf:square.and.pencil",
+          "view": "form",
+          "form": {
+            "title": "New Obsidian Note",
+            "subtitle": "Creates a Markdown file inside your configured vault",
+            "submitLabel": "Create Note",
+            "submitStepID": "new-note",
+            "fields": [
+              {
+                "id": "title",
+                "label": "Title",
+                "type": "text",
+                "placeholder": "Project Kickoff Notes",
+                "required": true
+              },
+              {
+                "id": "folder",
+                "label": "Folder",
+                "type": "text",
+                "placeholder": "Optional subfolder (e.g. Inbox)",
+                "required": false
+              },
+              {
+                "id": "body",
+                "label": "Body",
+                "type": "textarea",
+                "placeholder": "Write note content in Markdown…",
+                "required": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "open-vault",
+          "title": "Open Vault",
+          "subtitle": "Bring your Obsidian vault to the front",
+          "aliases": ["open", "vault"],
+          "icon": "app:Obsidian"
+        }
+      ]
+    }
+  ]
+}

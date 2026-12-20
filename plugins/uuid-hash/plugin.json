@@ -1,0 +1,88 @@
+{
+  "id": "uuid-hash",
+  "name": "UUID & Text Utilities",
+  "version": "1.0.0",
+  "description": "Pure offline zero-permission utilities: generate UUID v4, format ISO/Unix timestamps, slugify text, Base64 encode/decode, and URL encode/decode.",
+  "author": "Flit",
+  "category": "Utilities",
+  "icon": "sf:number.square.fill:#10B981",
+  "entry": "main.js",
+  "homepage": "https://github.com/jrmd/flit-plugins/tree/main/plugins/uuid-hash",
+  "permissions": [],
+  "actions": [
+    {
+      "id": "uuid-hash",
+      "title": "UUID & Text Utilities",
+      "aliases": ["uuid", "timestamp", "slugify", "base64", "url encode"],
+      "subtitle": "Offline UUID, Timestamp, Slugify, Base64 & URL tools",
+      "icon": "sf:number.square.fill:#10B981",
+      "placeholder": "Choose utility...",
+      "subActions": [
+        {
+          "id": "uuid",
+          "title": "Generate UUID v4",
+          "subtitle": "Generate random RFC 4122 v4 UUIDs offline",
+          "aliases": ["uuid", "uuid4", "guid"],
+          "icon": "sf:key.fill:#10B981",
+          "hasItems": true,
+          "promoteToRoot": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "timestamp",
+          "title": "Timestamp (ISO / Unix)",
+          "subtitle": "Current time or parse a Unix/ISO timestamp",
+          "aliases": ["ts", "unix", "iso", "epoch", "now"],
+          "icon": "sf:clock.fill:#10B981",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "slugify",
+          "title": "Slugify Text",
+          "subtitle": "Convert text to kebab, snake, camel, or Pascal case",
+          "aliases": ["slug", "kebab", "snake", "camel"],
+          "icon": "sf:textformat.abc:#10B981",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "base64-encode",
+          "title": "Base64 Encode",
+          "subtitle": "UTF-8 safe Base64 encoding offline",
+          "aliases": ["b64 encode", "encode base64"],
+          "icon": "sf:lock.fill:#10B981",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "base64-decode",
+          "title": "Base64 Decode",
+          "subtitle": "UTF-8 safe Base64 decoding offline",
+          "aliases": ["b64 decode", "decode base64"],
+          "icon": "sf:lock.open.fill:#10B981",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "url-encode",
+          "title": "URL Encode",
+          "subtitle": "Percent-encode text for URLs",
+          "aliases": ["encode uri", "percent encode"],
+          "icon": "sf:link:#10B981",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "url-decode",
+          "title": "URL Decode",
+          "subtitle": "Decode percent-encoded URL text",
+          "aliases": ["decode uri", "percent decode"],
+          "icon": "sf:link.badge.plus:#10B981",
+          "hasItems": true,
+          "view": "listWithPreview"
+        }
+      ]
+    }
+  ]
+}

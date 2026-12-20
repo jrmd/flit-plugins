@@ -1,0 +1,64 @@
+{
+  "id": "calendar-links",
+  "name": "Calendar Links",
+  "version": "1.0.0",
+  "description": "Open Apple Calendar, create a Google Calendar event, or jump to Outlook Calendar.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "sf:calendar",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "calendar-links",
+      "title": "Calendar",
+      "aliases": ["cal", "events", "gcal", "outlook"],
+      "subtitle": "Open calendars or compose new events",
+      "icon": "sf:calendar",
+      "placeholder": "Choose a calendar action…",
+      "subActions": [
+        {
+          "id": "apple-calendar",
+          "title": "Apple Calendar",
+          "subtitle": "Open Apple Calendar",
+          "aliases": ["ical", "mac"],
+          "icon": "app:Calendar",
+          "urlTemplate": "ical://"
+        },
+        {
+          "id": "google-new-event",
+          "title": "Google Calendar New Event",
+          "subtitle": "Compose a new event in Google Calendar",
+          "aliases": ["gcal", "new", "event", "meet"],
+          "icon": "sf:calendar.badge.plus",
+          "acceptsFreeText": true,
+          "urlTemplate": "https://calendar.google.com/calendar/r/eventedit?text={query}"
+        },
+        {
+          "id": "google-calendar",
+          "title": "Google Calendar",
+          "subtitle": "Open Google Calendar on the web",
+          "aliases": ["gcal", "google"],
+          "icon": "sf:globe",
+          "urlTemplate": "https://calendar.google.com/calendar/r"
+        },
+        {
+          "id": "outlook-calendar",
+          "title": "Outlook Calendar",
+          "subtitle": "Open Outlook Calendar on the web",
+          "aliases": ["outlook", "o365"],
+          "icon": "sf:calendar.circle",
+          "urlTemplate": "https://outlook.office.com/calendar/view/month"
+        },
+        {
+          "id": "outlook-new-event",
+          "title": "Outlook New Event",
+          "subtitle": "Compose a new event in Outlook Calendar",
+          "aliases": ["outlook", "new", "event"],
+          "icon": "sf:calendar.badge.plus",
+          "acceptsFreeText": true,
+          "urlTemplate": "https://outlook.office.com/calendar/0/deeplink/compose?subject={query}"
+        }
+      ]
+    }
+  ]
+}

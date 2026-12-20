@@ -1,0 +1,30 @@
+name: Validate Plugins Catalog
+
+on:
+  push:
+    paths:
+      - "plugins/**"
+      - "schema/**"
+      - "scripts/**"
+      - ".github/workflows/validate-plugins.yml"
+  pull_request:
+    paths:
+      - "plugins/**"
+      - "schema/**"
+      - "scripts/**"
+      - ".github/workflows/validate-plugins.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate plugins and build registry.json
+        run: node scripts/build-registry.mjs

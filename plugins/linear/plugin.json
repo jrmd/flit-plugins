@@ -1,0 +1,65 @@
+{
+  "id": "linear",
+  "name": "Linear",
+  "version": "1.0.0",
+  "description": "Quickly open Linear, view your issues and inbox, create a new issue, or search.",
+  "author": "Flit",
+  "category": "Developer",
+  "icon": "app:Linear",
+  "homepage": "https://linear.app",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "linear",
+      "title": "Linear",
+      "aliases": ["lin", "linear issues"],
+      "subtitle": "Open Linear views and search issues",
+      "icon": "app:Linear",
+      "placeholder": "Search Linear actions...",
+      "subActions": [
+        {
+          "id": "open",
+          "title": "Open Linear",
+          "subtitle": "Launch the Linear desktop app",
+          "aliases": ["launch", "app"],
+          "icon": "app:Linear",
+          "urlTemplate": "linear://"
+        },
+        {
+          "id": "my-issues",
+          "title": "My Issues",
+          "subtitle": "Open your assigned Linear issues",
+          "aliases": ["assigned", "mine", "issues"],
+          "icon": "sf:checklist:#5E6AD2",
+          "promoteToRoot": true,
+          "urlTemplate": "https://linear.app/my-issues"
+        },
+        {
+          "id": "inbox",
+          "title": "Inbox",
+          "subtitle": "Open Linear notifications and inbox",
+          "aliases": ["notifications", "triage"],
+          "icon": "sf:tray.fill:#5E6AD2",
+          "urlTemplate": "https://linear.app/inbox"
+        },
+        {
+          "id": "new-issue",
+          "title": "New Issue",
+          "subtitle": "Create a new Linear issue",
+          "aliases": ["create", "add issue", "new"],
+          "icon": "sf:plus.circle.fill:#5E6AD2",
+          "urlTemplate": "https://linear.app/new"
+        },
+        {
+          "id": "search",
+          "title": "Search Issues",
+          "subtitle": "Search Linear issues by keyword",
+          "aliases": ["find", "lookup", "query"],
+          "icon": "sf:magnifyingglass:#5E6AD2",
+          "acceptsFreeText": true,
+          "urlTemplate": "https://linear.app/search?q={{query}}"
+        }
+      ]
+    }
+  ]
+}

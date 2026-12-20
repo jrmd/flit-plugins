@@ -1,0 +1,65 @@
+{
+  "id": "bear",
+  "name": "Bear",
+  "version": "1.0.0",
+  "description": "Search notes, create new notes, and jump to Today, Todo, or Untagged views in Bear.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:Bear",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "bear",
+      "title": "Bear",
+      "aliases": ["notes", "bearapp"],
+      "subtitle": "Search and capture notes in Bear",
+      "icon": "app:Bear",
+      "placeholder": "Choose a Bear action…",
+      "subActions": [
+        {
+          "id": "search",
+          "title": "Search Notes",
+          "subtitle": "Search your Bear library",
+          "aliases": ["find", "search"],
+          "icon": "sf:magnifyingglass",
+          "acceptsFreeText": true,
+          "urlTemplate": "bear://x-callback-url/search?term={query}"
+        },
+        {
+          "id": "new-note",
+          "title": "New Note",
+          "subtitle": "Create a new note in Bear",
+          "aliases": ["create", "new", "add"],
+          "icon": "sf:square.and.pencil",
+          "acceptsFreeText": true,
+          "promoteToRoot": true,
+          "urlTemplate": "bear://x-callback-url/create?title={query}"
+        },
+        {
+          "id": "today",
+          "title": "Today",
+          "subtitle": "Show notes modified today",
+          "aliases": ["daily"],
+          "icon": "sf:calendar",
+          "urlTemplate": "bear://x-callback-url/today"
+        },
+        {
+          "id": "todo",
+          "title": "Todo",
+          "subtitle": "Show notes with open todos",
+          "aliases": ["tasks", "checklist"],
+          "icon": "sf:checklist",
+          "urlTemplate": "bear://x-callback-url/todo"
+        },
+        {
+          "id": "untagged",
+          "title": "Untagged",
+          "subtitle": "Show notes without tags",
+          "aliases": ["inbox"],
+          "icon": "sf:tag.slash",
+          "urlTemplate": "bear://x-callback-url/untagged"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "things",
+  "name": "Things",
+  "version": "1.0.0",
+  "description": "Jump to Today, Inbox, Anytime, Upcoming, or Logbook, and quickly add tasks to Things 3.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:Things3",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "things",
+      "title": "Things",
+      "aliases": ["things3", "todo", "tasks"],
+      "subtitle": "Manage tasks and views in Things 3",
+      "icon": "app:Things3",
+      "placeholder": "Choose a Things action…",
+      "subActions": [
+        {
+          "id": "today",
+          "title": "Today",
+          "subtitle": "Open Things Today list",
+          "aliases": ["daily"],
+          "icon": "sf:star.fill",
+          "promoteToRoot": true,
+          "urlTemplate": "things:///show?id=today"
+        },
+        {
+          "id": "inbox",
+          "title": "Inbox",
+          "subtitle": "Open Things Inbox",
+          "aliases": ["in"],
+          "icon": "sf:tray.fill",
+          "urlTemplate": "things:///show?id=inbox"
+        },
+        {
+          "id": "anytime",
+          "title": "Anytime",
+          "subtitle": "Open Things Anytime list",
+          "aliases": ["later"],
+          "icon": "sf:square.stack.3d.up.fill",
+          "urlTemplate": "things:///show?id=anytime"
+        },
+        {
+          "id": "upcoming",
+          "title": "Upcoming",
+          "subtitle": "Open Things Upcoming schedule",
+          "aliases": ["calendar", "next"],
+          "icon": "sf:calendar",
+          "urlTemplate": "things:///show?id=upcoming"
+        },
+        {
+          "id": "logbook",
+          "title": "Logbook",
+          "subtitle": "Review completed tasks",
+          "aliases": ["done", "completed"],
+          "icon": "sf:book.closed.fill",
+          "urlTemplate": "things:///show?id=logbook"
+        },
+        {
+          "id": "add",
+          "title": "Add To-Do",
+          "subtitle": "Create a new task in Things Inbox",
+          "aliases": ["new", "create", "task"],
+          "icon": "sf:plus.circle.fill",
+          "acceptsFreeText": true,
+          "promoteToRoot": true,
+          "urlTemplate": "things:///add?title={query}"
+        }
+      ]
+    }
+  ]
+}

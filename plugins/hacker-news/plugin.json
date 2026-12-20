@@ -1,0 +1,55 @@
+{
+  "id": "hacker-news",
+  "name": "Hacker News",
+  "version": "1.0.0",
+  "description": "Browse Hacker News front page stories and search archives via Algolia with previews, article links, and comment threads.",
+  "author": "Flit",
+  "category": "Web",
+  "icon": "badge:HN:#FF6600",
+  "entry": "main.js",
+  "homepage": "https://news.ycombinator.com",
+  "permissions": [
+    "url:open",
+    "clipboard:write",
+    "fetch:hn.algolia.com"
+  ],
+  "actions": [
+    {
+      "id": "hacker-news",
+      "title": "Hacker News",
+      "aliases": ["hn", "hackernews", "news"],
+      "subtitle": "Read top stories and search Hacker News",
+      "icon": "badge:HN:#FF6600",
+      "placeholder": "Choose Hacker News action...",
+      "subActions": [
+        {
+          "id": "top-stories",
+          "title": "Top Stories",
+          "subtitle": "Browse the current Hacker News front page",
+          "aliases": ["hn top", "front page", "top"],
+          "icon": "sf:flame.fill:#FF6600",
+          "hasItems": true,
+          "promoteToRoot": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "search-stories",
+          "title": "Search Stories",
+          "subtitle": "Search Hacker News stories via Algolia",
+          "aliases": ["hn search", "find"],
+          "icon": "sf:magnifyingglass:#FF6600",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "open-hn",
+          "title": "Open news.ycombinator.com",
+          "subtitle": "Open the Hacker News website",
+          "aliases": ["open", "site"],
+          "icon": "sf:safari:#FF6600",
+          "urlTemplate": "https://news.ycombinator.com"
+        }
+      ]
+    }
+  ]
+}

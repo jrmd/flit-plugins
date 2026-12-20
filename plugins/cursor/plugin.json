@@ -1,0 +1,47 @@
+{
+  "id": "cursor",
+  "name": "Cursor",
+  "version": "1.0.0",
+  "description": "Quickly launch Cursor, open Cursor settings, or open a new editor window.",
+  "author": "Flit",
+  "category": "Developer",
+  "icon": "app:Cursor",
+  "homepage": "https://cursor.com",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "cursor",
+      "title": "Cursor",
+      "aliases": ["cursor ide", "editor"],
+      "subtitle": "Open Cursor views and windows",
+      "icon": "app:Cursor",
+      "placeholder": "Search Cursor actions...",
+      "subActions": [
+        {
+          "id": "open",
+          "title": "Open Cursor",
+          "subtitle": "Launch the Cursor editor",
+          "aliases": ["launch", "app"],
+          "icon": "app:Cursor",
+          "urlTemplate": "cursor://"
+        },
+        {
+          "id": "settings",
+          "title": "Settings",
+          "subtitle": "Open Cursor settings",
+          "aliases": ["preferences", "config", "prefs"],
+          "icon": "sf:gearshape.fill:#8B5CF6",
+          "urlTemplate": "cursor://settings"
+        },
+        {
+          "id": "new-window",
+          "title": "New Window",
+          "subtitle": "Open a new blank Cursor window",
+          "aliases": ["window", "new"],
+          "icon": "sf:macwindow.badge.plus:#8B5CF6",
+          "urlTemplate": "cursor://?windowId=_blank"
+        }
+      ]
+    }
+  ]
+}

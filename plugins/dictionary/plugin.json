@@ -1,0 +1,28 @@
+{
+  "id": "dictionary",
+  "name": "Dictionary",
+  "version": "1.0.0",
+  "description": "Define English words with rich detail cards featuring phonetics, parts of speech, definitions, examples, and synonyms.",
+  "author": "Flit",
+  "category": "Utilities",
+  "icon": "sf:character.book.closed.fill:#6366F1",
+  "entry": "main.js",
+  "homepage": "https://dictionaryapi.dev",
+  "permissions": [
+    "url:open",
+    "clipboard:write",
+    "fetch:api.dictionaryapi.dev"
+  ],
+  "actions": [
+    {
+      "id": "define",
+      "title": "Define Word",
+      "aliases": ["dict", "define", "dictionary", "meaning"],
+      "subtitle": "Look up word definitions, phonetics, and examples",
+      "icon": "sf:character.book.closed.fill:#6366F1",
+      "placeholder": "Type a word to define...",
+      "acceptsFreeText": true,
+      "promoteToRoot": true
+    }
+  ]
+}

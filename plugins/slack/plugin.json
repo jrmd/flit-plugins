@@ -1,0 +1,63 @@
+{
+  "id": "slack",
+  "name": "Slack",
+  "version": "1.0.0",
+  "description": "Quickly jump into Slack, search messages, direct messages, activity, and unread channels.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:Slack",
+  "homepage": "https://slack.com",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "slack",
+      "title": "Slack",
+      "aliases": ["chat", "messages"],
+      "subtitle": "Open Slack views and unread channels",
+      "icon": "app:Slack",
+      "placeholder": "Search Slack actions...",
+      "subActions": [
+        {
+          "id": "open",
+          "title": "Open Slack",
+          "subtitle": "Launch the Slack desktop app",
+          "aliases": ["launch", "app"],
+          "icon": "app:Slack",
+          "urlTemplate": "slack://open"
+        },
+        {
+          "id": "search",
+          "title": "Search",
+          "subtitle": "Open Slack search",
+          "aliases": ["find", "lookup", "messages"],
+          "icon": "sf:magnifyingglass:#4A154B",
+          "urlTemplate": "slack://search"
+        },
+        {
+          "id": "dms",
+          "title": "Direct Messages",
+          "subtitle": "Open Slack DMs",
+          "aliases": ["dm", "direct", "messages"],
+          "icon": "sf:bubble.left.and.bubble.right.fill:#4A154B",
+          "urlTemplate": "slack://channel?id=dms"
+        },
+        {
+          "id": "activity",
+          "title": "Activity",
+          "subtitle": "Open Slack mentions and reactions",
+          "aliases": ["mentions", "notifications", "reactions"],
+          "icon": "sf:bell.fill:#4A154B",
+          "urlTemplate": "slack://activity"
+        },
+        {
+          "id": "unreads",
+          "title": "Unreads",
+          "subtitle": "Open all unread Slack messages",
+          "aliases": ["unread", "all unreads"],
+          "icon": "sf:tray.full.fill:#4A154B",
+          "urlTemplate": "slack://unreads"
+        }
+      ]
+    }
+  ]
+}

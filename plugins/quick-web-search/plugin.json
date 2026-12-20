@@ -1,0 +1,97 @@
+{
+  "id": "quick-web-search",
+  "name": "Quick Web Search",
+  "version": "1.0.0",
+  "description": "Search Google, DuckDuckGo, YouTube, Perplexity, Stack Overflow, Wikipedia, GitHub Code, and Maps directly from Flit.",
+  "author": "Flit",
+  "category": "Web",
+  "icon": "sf:magnifyingglass.circle.fill:#3B82F6",
+  "homepage": "https://github.com/jrmd/flit-plugins/tree/main/plugins/quick-web-search",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "web-search",
+      "title": "Web Search",
+      "aliases": ["search", "web", "lookup"],
+      "subtitle": "Search popular sites and engines",
+      "icon": "sf:globe:#3B82F6",
+      "placeholder": "Choose search engine...",
+      "subActions": [
+        {
+          "id": "google",
+          "title": "Search Google",
+          "subtitle": "Search Google for a query",
+          "aliases": ["google", "g", "web"],
+          "icon": "sf:magnifyingglass:#4285F4",
+          "acceptsFreeText": true,
+          "promoteToRoot": true,
+          "urlTemplate": "https://www.google.com/search?q={{query}}"
+        },
+        {
+          "id": "duckduckgo",
+          "title": "Search DuckDuckGo",
+          "subtitle": "Private web search on DuckDuckGo",
+          "aliases": ["ddg", "duckduckgo", "duck"],
+          "icon": "sf:shield.lefthalf.filled:#DE5833",
+          "acceptsFreeText": true,
+          "urlTemplate": "https://duckduckgo.com/?q={{query}}"
+        },
+        {
+          "id": "youtube",
+          "title": "Search YouTube",
+          "subtitle": "Search YouTube videos",
+          "aliases": ["youtube", "yt", "video"],
+          "icon": "sf:play.rectangle.fill:#FF0000",
+          "acceptsFreeText": true,
+          "promoteToRoot": true,
+          "urlTemplate": "https://www.youtube.com/results?search_query={{query}}"
+        },
+        {
+          "id": "perplexity",
+          "title": "Ask Perplexity",
+          "subtitle": "Search and ask questions on Perplexity",
+          "aliases": ["pplx", "perplexity", "ask"],
+          "icon": "sf:sparkles:#20B2AA",
+          "acceptsFreeText": true,
+          "urlTemplate": "https://www.perplexity.ai/search?q={{query}}"
+        },
+        {
+          "id": "stackoverflow",
+          "title": "Search Stack Overflow",
+          "subtitle": "Find programming Q&A on Stack Overflow",
+          "aliases": ["so", "stack", "stackoverflow"],
+          "icon": "sf:chevron.left.forwardslash.chevron.right:#F48024",
+          "acceptsFreeText": true,
+          "urlTemplate": "https://stackoverflow.com/search?q={{query}}"
+        },
+        {
+          "id": "wikipedia",
+          "title": "Search Wikipedia",
+          "subtitle": "Look up articles on Wikipedia",
+          "aliases": ["wiki", "wikipedia"],
+          "icon": "sf:book.closed.fill:#9CA3AF",
+          "acceptsFreeText": true,
+          "urlTemplate": "https://en.wikipedia.org/wiki/Special:Search?search={{query}}"
+        },
+        {
+          "id": "github-code",
+          "title": "Search GitHub Code",
+          "subtitle": "Search code across GitHub repositories",
+          "aliases": ["gh code", "code search", "github code"],
+          "icon": "sf:doc.text.magnifyingglass:#6E5494",
+          "acceptsFreeText": true,
+          "urlTemplate": "https://github.com/search?q={{query}}&type=code"
+        },
+        {
+          "id": "maps",
+          "title": "Search Maps",
+          "subtitle": "Search locations in Apple Maps",
+          "aliases": ["maps", "directions", "place"],
+          "icon": "sf:map.fill:#34C759",
+          "acceptsFreeText": true,
+          "urlTemplate": "https://maps.apple.com/?q={{query}}"
+        }
+      ]
+    }
+  ]
+}

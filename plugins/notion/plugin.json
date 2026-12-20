@@ -1,0 +1,55 @@
+{
+  "id": "notion",
+  "name": "Notion",
+  "version": "1.0.0",
+  "description": "Open Notion, create a new page, or search your workspace on the web.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:Notion",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "notion",
+      "title": "Notion",
+      "aliases": ["docs", "wiki"],
+      "subtitle": "Open Notion and create pages",
+      "icon": "app:Notion",
+      "placeholder": "Choose a Notion action…",
+      "subActions": [
+        {
+          "id": "open",
+          "title": "Open Notion",
+          "subtitle": "Launch the Notion desktop app",
+          "aliases": ["app", "home"],
+          "icon": "app:Notion",
+          "urlTemplate": "notion://"
+        },
+        {
+          "id": "new-page",
+          "title": "New Page",
+          "subtitle": "Create a new Notion page",
+          "aliases": ["create", "new", "doc"],
+          "icon": "sf:doc.badge.plus",
+          "urlTemplate": "https://www.notion.so/new"
+        },
+        {
+          "id": "search",
+          "title": "Search Notion",
+          "subtitle": "Search your Notion workspace on the web",
+          "aliases": ["find"],
+          "icon": "sf:magnifyingglass",
+          "acceptsFreeText": true,
+          "urlTemplate": "https://www.notion.so/search?q={query}"
+        },
+        {
+          "id": "open-web",
+          "title": "Open Notion (Web)",
+          "subtitle": "Open Notion in your default browser",
+          "aliases": ["web", "browser"],
+          "icon": "sf:globe",
+          "urlTemplate": "https://www.notion.so/"
+        }
+      ]
+    }
+  ]
+}

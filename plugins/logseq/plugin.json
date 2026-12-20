@@ -1,0 +1,79 @@
+{
+  "id": "logseq",
+  "name": "Logseq",
+  "version": "1.0.0",
+  "description": "Open Logseq, jump to today's journal, quick-capture blocks, or search Markdown pages in your local graph.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:Logseq",
+  "entry": "main.js",
+  "permissions": [
+    "url:open",
+    "file:open",
+    "clipboard:write",
+    "fs:read:$graphPath"
+  ],
+  "settings": [
+    {
+      "key": "graphPath",
+      "label": "Graph Folder",
+      "type": "folder",
+      "required": false,
+      "placeholder": "/Users/you/Documents/Logseq",
+      "helpText": "Optional local Logseq graph folder for fast offline page search."
+    },
+    {
+      "key": "graphName",
+      "label": "Graph Name",
+      "type": "string",
+      "required": false,
+      "placeholder": "my-graph",
+      "helpText": "Optional graph name used in logseq:// deep links. Defaults to the folder name."
+    }
+  ],
+  "actions": [
+    {
+      "id": "logseq",
+      "title": "Logseq",
+      "aliases": ["graph", "journal", "notes"],
+      "subtitle": "Navigate journals and search pages in Logseq",
+      "icon": "app:Logseq",
+      "placeholder": "Choose a Logseq action…",
+      "subActions": [
+        {
+          "id": "open",
+          "title": "Open Logseq",
+          "subtitle": "Launch Logseq",
+          "aliases": ["app"],
+          "icon": "app:Logseq",
+          "urlTemplate": "logseq://"
+        },
+        {
+          "id": "today",
+          "title": "Today's Journal",
+          "subtitle": "Open today's journal page in Logseq",
+          "aliases": ["daily", "journal", "today"],
+          "icon": "sf:calendar"
+        },
+        {
+          "id": "search-pages",
+          "title": "Search Pages",
+          "subtitle": "Search Markdown pages and journals in your graph",
+          "aliases": ["search", "find", "pages"],
+          "icon": "sf:magnifyingglass",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "quick-capture",
+          "title": "Quick Capture",
+          "subtitle": "Append a note to today's journal",
+          "aliases": ["capture", "add", "append"],
+          "icon": "sf:plus.bubble",
+          "acceptsFreeText": true,
+          "urlTemplate": "logseq://x-callback-url/quickCapture?append=true&content={query}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "github",
+  "name": "GitHub",
+  "version": "1.0.0",
+  "description": "Search GitHub repositories, issues, and your open pull requests with live Markdown previews. Optional Keychain token increases rate limits and enables My PRs.",
+  "author": "Flit",
+  "category": "Developer",
+  "icon": "sf:chevron.left.forwardslash.chevron.right:#6E5494",
+  "entry": "main.js",
+  "homepage": "https://github.com",
+  "permissions": [
+    "url:open",
+    "clipboard:write",
+    "fetch:api.github.com"
+  ],
+  "settings": [
+    {
+      "key": "token",
+      "label": "Personal Access Token (optional)",
+      "type": "secret",
+      "required": false,
+      "placeholder": "ghp_...",
+      "helpText": "Stored securely in macOS Keychain. Enables My PRs and higher API rate limits."
+    }
+  ],
+  "actions": [
+    {
+      "id": "github",
+      "title": "GitHub",
+      "aliases": ["gh", "git"],
+      "subtitle": "Search repos, issues, pull requests, and quick links",
+      "icon": "sf:chevron.left.forwardslash.chevron.right:#6E5494",
+      "placeholder": "Search GitHub actions...",
+      "subActions": [
+        {
+          "id": "search-repos",
+          "title": "Search Repositories",
+          "subtitle": "Search GitHub repositories with live previews",
+          "aliases": ["repo", "repos", "gh repo"],
+          "icon": "sf:book.closed.fill:#6E5494",
+          "hasItems": true,
+          "promoteToRoot": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "my-prs",
+          "title": "My Pull Requests",
+          "subtitle": "Open pull requests authored by you (requires token)",
+          "aliases": ["prs", "pull requests", "my pr"],
+          "icon": "sf:arrow.triangle.pull:#3FB950",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "search-issues",
+          "title": "Search Issues",
+          "subtitle": "Search issues and pull requests across GitHub",
+          "aliases": ["issue", "issues", "bug"],
+          "icon": "sf:smallcircle.filled.circle:#3FB950",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "open-home",
+          "title": "Open GitHub",
+          "subtitle": "Open github.com in your browser",
+          "aliases": ["home", "open"],
+          "icon": "sf:globe:#6E5494",
+          "urlTemplate": "https://github.com"
+        },
+        {
+          "id": "notifications",
+          "title": "Notifications",
+          "subtitle": "Open GitHub notifications inbox",
+          "aliases": ["inbox", "alerts"],
+          "icon": "sf:bell.fill:#6E5494",
+          "urlTemplate": "https://github.com/notifications"
+        },
+        {
+          "id": "new-repo",
+          "title": "New Repository",
+          "subtitle": "Create a new repository on GitHub",
+          "aliases": ["create repo"],
+          "icon": "sf:plus.rectangle.on.folder.fill:#6E5494",
+          "urlTemplate": "https://github.com/new"
+        },
+        {
+          "id": "gists",
+          "title": "Gists",
+          "subtitle": "Open GitHub Gists",
+          "aliases": ["gist", "snippets"],
+          "icon": "sf:doc.plaintext.fill:#6E5494",
+          "urlTemplate": "https://gist.github.com"
+        }
+      ]
+    }
+  ]
+}

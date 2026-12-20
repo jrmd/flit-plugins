@@ -1,0 +1,56 @@
+{
+  "id": "apple-notes",
+  "name": "Apple Notes",
+  "version": "1.0.0",
+  "description": "Open Apple Notes, create quick notes, and run Shortcuts-backed note capture workflows.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:Notes",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "apple-notes",
+      "title": "Apple Notes",
+      "aliases": ["notes", "anotes"],
+      "subtitle": "Open and capture notes in Apple Notes",
+      "icon": "app:Notes",
+      "placeholder": "Choose an Apple Notes action…",
+      "subActions": [
+        {
+          "id": "open",
+          "title": "Open Notes",
+          "subtitle": "Launch Apple Notes",
+          "aliases": ["app"],
+          "icon": "sf:note.text",
+          "urlTemplate": "notes://"
+        },
+        {
+          "id": "new-note",
+          "title": "New Note (Shortcut)",
+          "subtitle": "Runs the 'New Note' Apple Shortcut with optional text",
+          "aliases": ["create", "new", "quick"],
+          "icon": "sf:square.and.pencil",
+          "acceptsFreeText": true,
+          "urlTemplate": "shortcuts://run-shortcut?name=New%20Note&input=text&text={query}"
+        },
+        {
+          "id": "search-notes",
+          "title": "Search Notes (Shortcut)",
+          "subtitle": "Runs the 'Search Notes' Apple Shortcut",
+          "aliases": ["find", "search"],
+          "icon": "sf:magnifyingglass",
+          "acceptsFreeText": true,
+          "urlTemplate": "shortcuts://run-shortcut?name=Search%20Notes&input=text&text={query}"
+        },
+        {
+          "id": "open-shortcuts",
+          "title": "Configure Shortcuts",
+          "subtitle": "Open Apple Shortcuts app to customize note flows",
+          "aliases": ["shortcuts", "setup"],
+          "icon": "sf:slider.horizontal.3",
+          "urlTemplate": "shortcuts://"
+        }
+      ]
+    }
+  ]
+}

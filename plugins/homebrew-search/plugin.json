@@ -1,0 +1,55 @@
+{
+  "id": "homebrew-search",
+  "name": "Homebrew Search",
+  "version": "1.0.0",
+  "description": "Search Homebrew formulae and casks with fast cached popularity rankings, rich detail cards, and one-key copy for brew install.",
+  "author": "Flit",
+  "category": "Developer",
+  "icon": "sf:mug.fill:#FBB040",
+  "entry": "main.js",
+  "homepage": "https://formulae.brew.sh",
+  "permissions": [
+    "url:open",
+    "clipboard:write",
+    "fetch:formulae.brew.sh"
+  ],
+  "actions": [
+    {
+      "id": "homebrew",
+      "title": "Homebrew",
+      "aliases": ["brew", "homebrew", "cask"],
+      "subtitle": "Search Homebrew formulae and casks",
+      "icon": "sf:mug.fill:#FBB040",
+      "placeholder": "Search Formulae or Casks...",
+      "subActions": [
+        {
+          "id": "search-formulae",
+          "title": "Search Formulae",
+          "subtitle": "CLI tools and libraries from homebrew/core",
+          "aliases": ["formula", "formulae", "brew formula"],
+          "icon": "sf:terminal.fill:#FBB040",
+          "hasItems": true,
+          "promoteToRoot": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "search-casks",
+          "title": "Search Casks",
+          "subtitle": "macOS apps and fonts from homebrew/cask",
+          "aliases": ["cask", "casks", "brew cask"],
+          "icon": "sf:macwindow:#FBB040",
+          "hasItems": true,
+          "view": "listWithPreview"
+        },
+        {
+          "id": "open-site",
+          "title": "Open formulae.brew.sh",
+          "subtitle": "Browse Homebrew formulae online",
+          "aliases": ["website", "open"],
+          "icon": "sf:globe:#FBB040",
+          "urlTemplate": "https://formulae.brew.sh"
+        }
+      ]
+    }
+  ]
+}

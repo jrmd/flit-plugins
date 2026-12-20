@@ -1,0 +1,269 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/jrmd/flit-plugins/main/schema/plugin.schema.json",
+  "title": "Flit Plugin Manifest",
+  "description": "Schema for Flit zero-build JSON and JavaScript plugin manifests (plugin.json).",
+  "type": "object",
+  "required": ["id", "name", "version", "actions"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$"
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "category": {
+      "type": "string",
+      "enum": ["Productivity", "Developer", "Web", "Utilities", "System"]
+    },
+    "icon": {
+      "type": "string",
+      "pattern": "^(app|sf|emoji|file|badge):.+"
+    },
+    "entry": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_./-]+\\.js$"
+    },
+    "homepage": {
+      "type": "string",
+      "format": "uri"
+    },
+    "permissions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(url:open|file:open|clipboard:read|clipboard:write|paste|fetch:.+|fs:read:.+|fs:write:.+)$"
+      },
+      "uniqueItems": true
+    },
+    "settings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/settingSchema"
+      }
+    },
+    "actions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/actionManifest"
+      }
+    }
+  },
+  "$defs": {
+    "viewKind": {
+      "type": "string",
+      "enum": ["list", "listWithPreview", "detail", "form"]
+    },
+    "settingSchema": {
+      "type": "object",
+      "required": ["key", "label", "type"],
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "type": "string",
+          "enum": ["string", "folder", "secret", "toggle", "select"]
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "defaultValue": {
+          "type": "string"
+        },
+        "placeholder": {
+          "type": "string"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "helpText": {
+          "type": "string"
+        }
+      }
+    },
+    "formField": {
+      "type": "object",
+      "required": ["id", "label", "type"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "type": "string",
+          "enum": ["text", "textarea", "select", "toggle", "date"]
+        },
+        "placeholder": {
+          "type": "string"
+        },
+        "defaultValue": {
+          "type": "string"
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "formSpec": {
+      "type": "object",
+      "required": ["title", "submitLabel", "submitStepID", "fields"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "submitLabel": {
+          "type": "string",
+          "minLength": 1
+        },
+        "submitStepID": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/formField"
+          }
+        }
+      }
+    },
+    "subActionManifest": {
+      "type": "object",
+      "required": ["id", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "icon": {
+          "type": "string",
+          "pattern": "^(app|sf|emoji|file|badge):.+"
+        },
+        "hasItems": {
+          "type": "boolean"
+        },
+        "acceptsFreeText": {
+          "type": "boolean"
+        },
+        "promoteToRoot": {
+          "type": "boolean"
+        },
+        "urlTemplate": {
+          "type": "string"
+        },
+        "view": {
+          "$ref": "#/$defs/viewKind"
+        },
+        "form": {
+          "$ref": "#/$defs/formSpec"
+        }
+      }
+    },
+    "actionManifest": {
+      "type": "object",
+      "required": ["id", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "icon": {
+          "type": "string",
+          "pattern": "^(app|sf|emoji|file|badge):.+"
+        },
+        "placeholder": {
+          "type": "string"
+        },
+        "promoteToRoot": {
+          "type": "boolean"
+        },
+        "urlTemplate": {
+          "type": "string"
+        },
+        "acceptsFreeText": {
+          "type": "boolean"
+        },
+        "subActions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/subActionManifest"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "system-settings",
+  "name": "System Settings",
+  "version": "1.0.0",
+  "description": "Jump straight to macOS System Settings panes: Displays, Sound, Network, Bluetooth, Privacy & Security, Keyboard, Battery, Appearance, Notifications, and General.",
+  "author": "Flit",
+  "category": "System",
+  "icon": "app:System Settings",
+  "homepage": "https://support.apple.com/guide/mac-help/use-system-settings-mh15217/mac",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "system-settings",
+      "title": "System Settings",
+      "aliases": ["settings", "preferences", "system prefs"],
+      "subtitle": "Open macOS System Settings panes",
+      "icon": "app:System Settings",
+      "placeholder": "Search settings panes...",
+      "subActions": [
+        {
+          "id": "displays",
+          "title": "Displays",
+          "subtitle": "Resolution, brightness, Night Shift, and arrangement",
+          "aliases": ["monitor", "screen", "resolution", "brightness"],
+          "icon": "sf:display:#0A84FF",
+          "urlTemplate": "x-apple.systempreferences:com.apple.Displays-Settings.extension"
+        },
+        {
+          "id": "sound",
+          "title": "Sound",
+          "subtitle": "Output, input, and alert volume",
+          "aliases": ["audio", "volume", "speakers", "mic"],
+          "icon": "sf:speaker.wave.3.fill:#FF375F",
+          "urlTemplate": "x-apple.systempreferences:com.apple.Sound-Settings.extension"
+        },
+        {
+          "id": "network",
+          "title": "Network",
+          "subtitle": "Wi-Fi, Ethernet, VPN, and firewall",
+          "aliases": ["wifi", "wi-fi", "internet", "vpn", "ethernet"],
+          "icon": "sf:network:#0A84FF",
+          "urlTemplate": "x-apple.systempreferences:com.apple.Network-Settings.extension"
+        },
+        {
+          "id": "bluetooth",
+          "title": "Bluetooth",
+          "subtitle": "Pair and manage Bluetooth devices",
+          "aliases": ["bt", "airpods", "headphones", "wireless"],
+          "icon": "sf:bolt.horizontal.fill:#0A84FF",
+          "urlTemplate": "x-apple.systempreferences:com.apple.BluetoothSettings"
+        },
+        {
+          "id": "privacy-security",
+          "title": "Privacy & Security",
+          "subtitle": "Permissions, Accessibility, FileVault, and Gatekeeper",
+          "aliases": ["privacy", "security", "permissions", "accessibility"],
+          "icon": "sf:hand.raised.fill:#0A84FF",
+          "urlTemplate": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"
+        },
+        {
+          "id": "keyboard",
+          "title": "Keyboard",
+          "subtitle": "Key repeat, shortcuts, dictation, and input sources",
+          "aliases": ["keys", "shortcuts", "dictation", "input"],
+          "icon": "sf:keyboard.fill:#8E8E93",
+          "urlTemplate": "x-apple.systempreferences:com.apple.Keyboard-Settings.extension"
+        },
+        {
+          "id": "battery",
+          "title": "Battery",
+          "subtitle": "Battery health, Low Power Mode, and energy usage",
+          "aliases": ["power", "energy", "charge"],
+          "icon": "sf:battery.100percent:#30D158",
+          "urlTemplate": "x-apple.systempreferences:com.apple.Battery-Settings.extension"
+        },
+        {
+          "id": "appearance",
+          "title": "Appearance",
+          "subtitle": "Light/Dark mode, accent color, and scroll bars",
+          "aliases": ["theme", "dark mode", "light mode", "accent"],
+          "icon": "sf:circle.lefthalf.filled:#0A84FF",
+          "urlTemplate": "x-apple.systempreferences:com.apple.Appearance-Settings.extension"
+        },
+        {
+          "id": "notifications",
+          "title": "Notifications",
+          "subtitle": "Alerts, badges, and app notification settings",
+          "aliases": ["alerts", "banners", "badges"],
+          "icon": "sf:bell.badge.fill:#FF453A",
+          "urlTemplate": "x-apple.systempreferences:com.apple.Notifications-Settings.extension"
+        },
+        {
+          "id": "general",
+          "title": "General",
+          "subtitle": "About, Software Update, Storage, and AirDrop",
+          "aliases": ["about", "storage", "software update", "airdrop"],
+          "icon": "sf:gearshape.fill:#8E8E93",
+          "urlTemplate": "x-apple.systempreferences:com.apple.systempreferences.GeneralSettings"
+        }
+      ]
+    }
+  ]
+}

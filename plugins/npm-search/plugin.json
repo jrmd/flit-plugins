@@ -1,0 +1,28 @@
+{
+  "id": "npm-search",
+  "name": "npm Search",
+  "version": "1.0.0",
+  "description": "Search npm packages with rich detail cards, weekly download stats, and one-key copy for npm install.",
+  "author": "Flit",
+  "category": "Developer",
+  "icon": "badge:npm:#CB3837",
+  "entry": "main.js",
+  "homepage": "https://www.npmjs.com",
+  "permissions": [
+    "url:open",
+    "clipboard:write",
+    "fetch:registry.npmjs.org"
+  ],
+  "actions": [
+    {
+      "id": "search-packages",
+      "title": "npm Search",
+      "aliases": ["npm", "node package", "npmjs"],
+      "subtitle": "Search packages on the npm registry",
+      "icon": "badge:npm:#CB3837",
+      "placeholder": "Search npm packages...",
+      "acceptsFreeText": true,
+      "promoteToRoot": true
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "craft",
+  "name": "Craft",
+  "version": "1.0.0",
+  "description": "Open today's daily note, search documents, or create a new document in Craft.",
+  "author": "Flit",
+  "category": "Productivity",
+  "icon": "app:Craft",
+  "permissions": ["url:open"],
+  "actions": [
+    {
+      "id": "craft",
+      "title": "Craft",
+      "aliases": ["craftdocs", "docs"],
+      "subtitle": "Navigate and create documents in Craft",
+      "icon": "app:Craft",
+      "placeholder": "Choose a Craft action…",
+      "subActions": [
+        {
+          "id": "daily-note",
+          "title": "Daily Note",
+          "subtitle": "Open today's Craft daily note",
+          "aliases": ["today", "journal"],
+          "icon": "sf:calendar",
+          "urlTemplate": "craftdocs://openByQuery?query=today"
+        },
+        {
+          "id": "search",
+          "title": "Search",
+          "subtitle": "Search documents in Craft",
+          "aliases": ["find"],
+          "icon": "sf:magnifyingglass",
+          "acceptsFreeText": true,
+          "urlTemplate": "craftdocs://openByQuery?query={query}"
+        },
+        {
+          "id": "new-document",
+          "title": "New Document",
+          "subtitle": "Create a new Craft document",
+          "aliases": ["create", "new", "doc"],
+          "icon": "sf:doc.badge.plus",
+          "acceptsFreeText": true,
+          "urlTemplate": "craftdocs://createdocument?title={query}"
+        },
+        {
+          "id": "open",
+          "title": "Open Craft",
+          "subtitle": "Launch Craft",
+          "aliases": ["app"],
+          "icon": "app:Craft",
+          "urlTemplate": "craftdocs://"
+        }
+      ]
+    }
+  ]
+}

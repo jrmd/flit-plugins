@@ -1,0 +1,28 @@
+{
+  "id": "mdn-docs",
+  "name": "MDN Docs",
+  "version": "1.0.0",
+  "description": "Search MDN Web Docs for HTML, CSS, JavaScript, and Web API references with live previews.",
+  "author": "Flit",
+  "category": "Developer",
+  "icon": "badge:MDN:#83D0F2",
+  "entry": "main.js",
+  "homepage": "https://developer.mozilla.org",
+  "permissions": [
+    "url:open",
+    "clipboard:write",
+    "fetch:developer.mozilla.org"
+  ],
+  "actions": [
+    {
+      "id": "search-mdn",
+      "title": "MDN Docs",
+      "aliases": ["mdn", "mozilla", "web docs"],
+      "subtitle": "Search MDN Web Docs references and guides",
+      "icon": "badge:MDN:#83D0F2",
+      "placeholder": "Search MDN Docs (e.g. Array.map, grid, fetch)...",
+      "acceptsFreeText": true,
+      "promoteToRoot": true
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-20T18:58:02.411Z",
+  "baseURL": "https://raw.githubusercontent.com/jrmd/flit-plugins/main",
+  "plugins": [
+    {
+      "id": "apple-notes",
+      "name": "Apple Notes",
+      "version": "1.0.0",
+      "description": "Open Apple Notes, create quick notes, and run Shortcuts-backed note capture workflows.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Notes",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "87063acea8de64ed4731f208cec6e851fdad360845798d8211e3c8e759af0ec7",
+      "files": {
+        "plugin.json": "plugins/apple-notes/plugin.json"
+      },
+      "actions": [
+        "Open Notes",
+        "New Note (Shortcut)",
+        "Search Notes (Shortcut)",
+        "Configure Shortcuts"
+      ],
+      "hasJS": false,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.769Z"
+    },
+    {
+      "id": "bear",
+      "name": "Bear",
+      "version": "1.0.0",
+      "description": "Search notes, create new notes, and jump to Today, Todo, or Untagged views in Bear.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Bear",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "53c610c1da3198d80cadb33405b2d18245704a7cc89ee95347611a52a4eb7216",
+      "files": {
+        "plugin.json": "plugins/bear/plugin.json"
+      },
+      "actions": [
+        "Search Notes",
+        "New Note",
+        "Today",
+        "Todo",
+        "Untagged"
+      ],
+      "hasJS": false,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.765Z"
+    },
+    {
+      "id": "calendar-links",
+      "name": "Calendar Links",
+      "version": "1.0.0",
+      "description": "Open Apple Calendar, create a Google Calendar event, or jump to Outlook Calendar.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "sf:calendar",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "e85a9a1be108c40d4020664890f5ffe9d092e10d176df6a307bfaf039c87d65d",
+      "files": {
+        "plugin.json": "plugins/calendar-links/plugin.json"
+      },
+      "actions": [
+        "Apple Calendar",
+        "Google Calendar New Event",
+        "Google Calendar",
+        "Outlook Calendar",
+        "Outlook New Event"
+      ],
+      "hasJS": false,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.764Z"
+    },
+    {
+      "id": "craft",
+      "name": "Craft",
+      "version": "1.0.0",
+      "description": "Open today's daily note, search documents, or create a new document in Craft.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Craft",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "55db5150a6a78389c5f9483290edfe0710c2e6af55c79ed53cd47482e121c5e8",
+      "files": {
+        "plugin.json": "plugins/craft/plugin.json"
+      },
+      "actions": [
+        "Daily Note",
+        "Search",
+        "New Document",
+        "Open Craft"
+      ],
+      "hasJS": false,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.763Z"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "version": "1.0.0",
+      "description": "Quickly launch Cursor, open Cursor settings, or open a new editor window.",
+      "author": "Flit",
+      "category": "Developer",
+      "icon": "app:Cursor",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "000213bdc2fb9b91fe7f41ceb451aa355640ea8096a10f2d69506e3874e22dc5",
+      "files": {
+        "plugin.json": "plugins/cursor/plugin.json"
+      },
+      "actions": [
+        "Open Cursor",
+        "Settings",
+        "New Window"
+      ],
+      "hasJS": false,
+      "homepage": "https://cursor.com",
+      "updatedAt": "2026-12-20T18:57:42.764Z"
+    },
+    {
+      "id": "dictionary",
+      "name": "Dictionary",
+      "version": "1.0.0",
+      "description": "Define English words with rich detail cards featuring phonetics, parts of speech, definitions, examples, and synonyms.",
+      "author": "Flit",
+      "category": "Utilities",
+      "icon": "sf:character.book.closed.fill:#6366F1",
+      "permissions": [
+        "url:open",
+        "clipboard:write",
+        "fetch:api.dictionaryapi.dev"
+      ],
+      "sha256": "02b552d88910ea2ee16c4915c9cbe7fc3345b4696a9c9c00aee9cd32b457a904",
+      "files": {
+        "main.js": "plugins/dictionary/main.js",
+        "plugin.json": "plugins/dictionary/plugin.json"
+      },
+      "actions": [
+        "Define Word"
+      ],
+      "hasJS": true,
+      "homepage": "https://dictionaryapi.dev",
+      "updatedAt": "2026-12-20T18:57:42.768Z"
+    },
+    {
+      "id": "drafts",
+      "name": "Drafts",
+      "version": "1.0.0",
+      "description": "Open Drafts, quickly create a new draft, search notes, or jump to Inbox and Flagged.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Drafts",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "ecc986c963b933be3c1992da67dc5b1816f0967bc2be6f9bd36a840de000e70e",
+      "files": {
+        "plugin.json": "plugins/drafts/plugin.json"
+      },
+      "actions": [
+        "Open Drafts",
+        "Create Draft",
+        "Search",
+        "Inbox",
+        "Flagged"
+      ],
+      "hasJS": false,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.765Z"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "version": "1.0.0",
+      "description": "Search GitHub repositories, issues, and your open pull requests with live Markdown previews. Optional Keychain token increases rate limits and enables My PRs.",
+      "author": "Flit",
+      "category": "Developer",
+      "icon": "sf:chevron.left.forwardslash.chevron.right:#6E5494",
+      "permissions": [
+        "url:open",
+        "clipboard:write",
+        "fetch:api.github.com"
+      ],
+      "sha256": "e9f2effc5d819a53ad227d5be51cb89d72a8efbb8cc919e2d46757b74d8b4bd3",
+      "files": {
+        "main.js": "plugins/github/main.js",
+        "plugin.json": "plugins/github/plugin.json"
+      },
+      "actions": [
+        "Search Repositories",
+        "My Pull Requests",
+        "Search Issues",
+        "Open GitHub",
+        "Notifications",
+        "New Repository",
+        "Gists"
+      ],
+      "hasJS": true,
+      "homepage": "https://github.com",
+      "updatedAt": "2026-12-20T18:57:42.768Z"
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News",
+      "version": "1.0.0",
+      "description": "Browse Hacker News front page stories and search archives via Algolia with previews, article links, and comment threads.",
+      "author": "Flit",
+      "category": "Web",
+      "icon": "badge:HN:#FF6600",
+      "permissions": [
+        "url:open",
+        "clipboard:write",
+        "fetch:hn.algolia.com"
+      ],
+      "sha256": "523544a7823025b9425ff89a108c4c9de5c0e3dc11c6c935629814bf2a16b6de",
+      "files": {
+        "main.js": "plugins/hacker-news/main.js",
+        "plugin.json": "plugins/hacker-news/plugin.json"
+      },
+      "actions": [
+        "Top Stories",
+        "Search Stories",
+        "Open news.ycombinator.com"
+      ],
+      "hasJS": true,
+      "homepage": "https://news.ycombinator.com",
+      "updatedAt": "2026-12-20T18:57:42.763Z"
+    },
+    {
+      "id": "homebrew-search",
+      "name": "Homebrew Search",
+      "version": "1.0.0",
+      "description": "Search Homebrew formulae and casks with fast cached popularity rankings, rich detail cards, and one-key copy for brew install.",
+      "author": "Flit",
+      "category": "Developer",
+      "icon": "sf:mug.fill:#FBB040",
+      "permissions": [
+        "url:open",
+        "clipboard:write",
+        "fetch:formulae.brew.sh"
+      ],
+      "sha256": "7ba60685142e76950ca5ac766620ac72c2c02d657f97853c5958a4e7879e4745",
+      "files": {
+        "main.js": "plugins/homebrew-search/main.js",
+        "plugin.json": "plugins/homebrew-search/plugin.json"
+      },
+      "actions": [
+        "Search Formulae",
+        "Search Casks",
+        "Open formulae.brew.sh"
+      ],
+      "hasJS": true,
+      "homepage": "https://formulae.brew.sh",
+      "updatedAt": "2026-12-20T18:57:42.764Z"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "version": "1.0.0",
+      "description": "Quickly open Linear, view your issues and inbox, create a new issue, or search.",
+      "author": "Flit",
+      "category": "Developer",
+      "icon": "app:Linear",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "ea5d499371bf9909aad14079e32577186c93e1ae9f5933673cc646a6682d31ed",
+      "files": {
+        "plugin.json": "plugins/linear/plugin.json"
+      },
+      "actions": [
+        "Open Linear",
+        "My Issues",
+        "Inbox",
+        "New Issue",
+        "Search Issues"
+      ],
+      "hasJS": false,
+      "homepage": "https://linear.app",
+      "updatedAt": "2026-12-20T18:57:42.766Z"
+    },
+    {
+      "id": "logseq",
+      "name": "Logseq",
+      "version": "1.0.0",
+      "description": "Open Logseq, jump to today's journal, quick-capture blocks, or search Markdown pages in your local graph.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Logseq",
+      "permissions": [
+        "url:open",
+        "file:open",
+        "clipboard:write",
+        "fs:read:$graphPath"
+      ],
+      "sha256": "716c502f40663b0166f2d592f8e4c453c8bb8f954098ce4b0e0891ea014a8253",
+      "files": {
+        "main.js": "plugins/logseq/main.js",
+        "plugin.json": "plugins/logseq/plugin.json"
+      },
+      "actions": [
+        "Open Logseq",
+        "Today's Journal",
+        "Search Pages",
+        "Quick Capture"
+      ],
+      "hasJS": true,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.762Z"
+    },
+    {
+      "id": "mdn-docs",
+      "name": "MDN Docs",
+      "version": "1.0.0",
+      "description": "Search MDN Web Docs for HTML, CSS, JavaScript, and Web API references with live previews.",
+      "author": "Flit",
+      "category": "Developer",
+      "icon": "badge:MDN:#83D0F2",
+      "permissions": [
+        "url:open",
+        "clipboard:write",
+        "fetch:developer.mozilla.org"
+      ],
+      "sha256": "84816bfe3b5781a114efe71ea939d308e848258ec1200de6e6d542c9ca0eead4",
+      "files": {
+        "main.js": "plugins/mdn-docs/main.js",
+        "plugin.json": "plugins/mdn-docs/plugin.json"
+      },
+      "actions": [
+        "MDN Docs"
+      ],
+      "hasJS": true,
+      "homepage": "https://developer.mozilla.org",
+      "updatedAt": "2026-12-20T18:57:42.762Z"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "version": "1.0.0",
+      "description": "Open Notion, create a new page, or search your workspace on the web.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Notion",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "36451ad0add6d4df7a4b7da58574b6a66d543c6b916681e88261e1e4ddc4fe4a",
+      "files": {
+        "plugin.json": "plugins/notion/plugin.json"
+      },
+      "actions": [
+        "Open Notion",
+        "New Page",
+        "Search Notion",
+        "Open Notion (Web)"
+      ],
+      "hasJS": false,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.766Z"
+    },
+    {
+      "id": "npm-search",
+      "name": "npm Search",
+      "version": "1.0.0",
+      "description": "Search npm packages with rich detail cards, weekly download stats, and one-key copy for npm install.",
+      "author": "Flit",
+      "category": "Developer",
+      "icon": "badge:npm:#CB3837",
+      "permissions": [
+        "url:open",
+        "clipboard:write",
+        "fetch:registry.npmjs.org"
+      ],
+      "sha256": "ed69deea747641721cbee887d8b0afe728c7e8661254abc81497a66342959eb4",
+      "files": {
+        "main.js": "plugins/npm-search/main.js",
+        "plugin.json": "plugins/npm-search/plugin.json"
+      },
+      "actions": [
+        "npm Search"
+      ],
+      "hasJS": true,
+      "homepage": "https://www.npmjs.com",
+      "updatedAt": "2026-12-20T18:57:42.765Z"
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "version": "1.0.0",
+      "description": "Search Markdown notes with live preview, open today's Daily Note, create notes with a native form, and jump straight to your vault.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Obsidian",
+      "permissions": [
+        "url:open",
+        "file:open",
+        "clipboard:write",
+        "fs:read:$vaultPath",
+        "fs:write:$vaultPath"
+      ],
+      "sha256": "b1d1cc23b2d0151a91096e4f91b5e3eadd2cfc75b6c31eea348d3fa4af9c6175",
+      "files": {
+        "main.js": "plugins/obsidian/main.js",
+        "plugin.json": "plugins/obsidian/plugin.json"
+      },
+      "actions": [
+        "Daily Note",
+        "Search Notes",
+        "New Note",
+        "Open Vault"
+      ],
+      "hasJS": true,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.769Z"
+    },
+    {
+      "id": "quick-web-search",
+      "name": "Quick Web Search",
+      "version": "1.0.0",
+      "description": "Search Google, DuckDuckGo, YouTube, Perplexity, Stack Overflow, Wikipedia, GitHub Code, and Maps directly from Flit.",
+      "author": "Flit",
+      "category": "Web",
+      "icon": "sf:magnifyingglass.circle.fill:#3B82F6",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "8d7943d844c4e4c27914e78084495f18d7d9080f22cb4ddacf7bf6f581edb44c",
+      "files": {
+        "plugin.json": "plugins/quick-web-search/plugin.json"
+      },
+      "actions": [
+        "Search Google",
+        "Search DuckDuckGo",
+        "Search YouTube",
+        "Ask Perplexity",
+        "Search Stack Overflow",
+        "Search Wikipedia",
+        "Search GitHub Code",
+        "Search Maps"
+      ],
+      "hasJS": false,
+      "homepage": "https://github.com/jrmd/flit-plugins/tree/main/plugins/quick-web-search",
+      "updatedAt": "2026-12-20T18:57:42.761Z"
+    },
+    {
+      "id": "reminders",
+      "name": "Reminders",
+      "version": "1.0.0",
+      "description": "Jump straight to Reminders, Today, Scheduled, Flagged, or All lists in Apple Reminders.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Reminders",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "c5a14e5c8715d9dcee10ed653515760b3cb17f2300556c94935ab59d51bb3ca2",
+      "files": {
+        "plugin.json": "plugins/reminders/plugin.json"
+      },
+      "actions": [
+        "Reminders",
+        "Today",
+        "Scheduled",
+        "Flagged",
+        "All Reminders"
+      ],
+      "hasJS": false,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.770Z"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "version": "1.0.0",
+      "description": "Quickly jump into Slack, search messages, direct messages, activity, and unread channels.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Slack",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "d8d70daf8002c7e273077a2e4c07eca51ac717015811ec45e92c94f8fff50b25",
+      "files": {
+        "plugin.json": "plugins/slack/plugin.json"
+      },
+      "actions": [
+        "Open Slack",
+        "Search",
+        "Direct Messages",
+        "Activity",
+        "Unreads"
+      ],
+      "hasJS": false,
+      "homepage": "https://slack.com",
+      "updatedAt": "2026-12-20T18:57:42.768Z"
+    },
+    {
+      "id": "system-settings",
+      "name": "System Settings",
+      "version": "1.0.0",
+      "description": "Jump straight to macOS System Settings panes: Displays, Sound, Network, Bluetooth, Privacy & Security, Keyboard, Battery, Appearance, Notifications, and General.",
+      "author": "Flit",
+      "category": "System",
+      "icon": "app:System Settings",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "3a690037d37cca2b73225d1c7104eb55206dc810178381e340f8f1c384fef4ea",
+      "files": {
+        "plugin.json": "plugins/system-settings/plugin.json"
+      },
+      "actions": [
+        "Displays",
+        "Sound",
+        "Network",
+        "Bluetooth",
+        "Privacy & Security",
+        "Keyboard",
+        "Battery",
+        "Appearance",
+        "Notifications",
+        "General"
+      ],
+      "hasJS": false,
+      "homepage": "https://support.apple.com/guide/mac-help/use-system-settings-mh15217/mac",
+      "updatedAt": "2026-12-20T18:57:42.767Z"
+    },
+    {
+      "id": "things",
+      "name": "Things",
+      "version": "1.0.0",
+      "description": "Jump to Today, Inbox, Anytime, Upcoming, or Logbook, and quickly add tasks to Things 3.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Things3",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "47bd319e94c5d34680890cd0f46732621cb3c3641364cc34543940b261045e3e",
+      "files": {
+        "plugin.json": "plugins/things/plugin.json"
+      },
+      "actions": [
+        "Today",
+        "Inbox",
+        "Anytime",
+        "Upcoming",
+        "Logbook",
+        "Add To-Do"
+      ],
+      "hasJS": false,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.769Z"
+    },
+    {
+      "id": "todoist",
+      "name": "Todoist",
+      "version": "1.0.0",
+      "description": "Jump to Today, Inbox, or Upcoming, search tasks, and quick-add to-dos in Todoist.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:Todoist",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "acc67a4b726bc9007fbb04d2f847915f4d9f94e531783ac6e95a470104c275dd",
+      "files": {
+        "plugin.json": "plugins/todoist/plugin.json"
+      },
+      "actions": [
+        "Today",
+        "Inbox",
+        "Upcoming",
+        "Quick Add",
+        "Search"
+      ],
+      "hasJS": false,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.767Z"
+    },
+    {
+      "id": "ulysses",
+      "name": "Ulysses",
+      "version": "1.0.0",
+      "description": "Open your Ulysses library, create a new sheet, search writing, or reopen recent sheets.",
+      "author": "Flit",
+      "category": "Productivity",
+      "icon": "app:UlyssesMac",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "6df065e92aae65ecf0ceabde0e22edc4777103acd2f09dea3ab6644d05f4ce58",
+      "files": {
+        "plugin.json": "plugins/ulysses/plugin.json"
+      },
+      "actions": [
+        "Open Library",
+        "New Sheet",
+        "Search",
+        "Recent Sheets"
+      ],
+      "hasJS": false,
+      "homepage": null,
+      "updatedAt": "2026-12-20T18:57:42.762Z"
+    },
+    {
+      "id": "uuid-hash",
+      "name": "UUID & Text Utilities",
+      "version": "1.0.0",
+      "description": "Pure offline zero-permission utilities: generate UUID v4, format ISO/Unix timestamps, slugify text, Base64 encode/decode, and URL encode/decode.",
+      "author": "Flit",
+      "category": "Utilities",
+      "icon": "sf:number.square.fill:#10B981",
+      "permissions": [],
+      "sha256": "e9b0a4a9dff324d100a2dae8ed13ff824d09dc1abd8b76f8f11265ac8da599b6",
+      "files": {
+        "main.js": "plugins/uuid-hash/main.js",
+        "plugin.json": "plugins/uuid-hash/plugin.json"
+      },
+      "actions": [
+        "Generate UUID v4",
+        "Timestamp (ISO / Unix)",
+        "Slugify Text",
+        "Base64 Encode",
+        "Base64 Decode",
+        "URL Encode",
+        "URL Decode"
+      ],
+      "hasJS": true,
+      "homepage": "https://github.com/jrmd/flit-plugins/tree/main/plugins/uuid-hash",
+      "updatedAt": "2026-12-20T18:57:42.766Z"
+    },
+    {
+      "id": "vscode",
+      "name": "VS Code",
+      "version": "1.0.0",
+      "description": "Jump into Visual Studio Code, settings, extensions, a new window, or the command palette.",
+      "author": "Flit",
+      "category": "Developer",
+      "icon": "app:Visual Studio Code",
+      "permissions": [
+        "url:open"
+      ],
+      "sha256": "20c6d12cf9d1ec32667327d5ff43b612234482214ebf3ca58f80eee3a8c8591d",
+      "files": {
+        "plugin.json": "plugins/vscode/plugin.json"
+      },
+      "actions": [
+        "Open VS Code",
+        "Settings",
+        "Extensions",
+        "New Window",
+        "Command Palette"
+      ],
+      "hasJS": false,
+      "homepage": "https://code.visualstudio.com",
+      "updatedAt": "2026-12-20T18:57:42.770Z"
+    }
+  ]
+}
