@@ -1,7 +1,7 @@
 {
   "id": "todoist",
   "name": "Todoist",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Jump to Today, Inbox, or Upcoming, search tasks, and quick-add to-dos in Todoist.",
   "author": "Flit",
   "category": "Productivity",
@@ -48,7 +48,7 @@
           "icon": "sf:plus.circle.fill",
           "acceptsFreeText": true,
           "promoteToRoot": true,
-          "urlTemplate": "todoist://addtask?content={query}"
+          "urlTemplate": "todoist://addtask?content={{query}}"
         },
         {
           "id": "search",
@@ -57,7 +57,7 @@
           "aliases": ["find"],
           "icon": "sf:magnifyingglass",
           "acceptsFreeText": true,
-          "urlTemplate": "todoist://search?query={query}"
+          "urlTemplate": "todoist://search?query={{query}}"
         }
       ]
     }

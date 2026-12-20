@@ -1,7 +1,7 @@
 {
   "id": "craft",
   "name": "Craft",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open today's daily note, search documents, or create a new document in Craft.",
   "author": "Flit",
   "category": "Productivity",
@@ -31,7 +31,7 @@
           "aliases": ["find"],
           "icon": "sf:magnifyingglass",
           "acceptsFreeText": true,
-          "urlTemplate": "craftdocs://openByQuery?query={query}"
+          "urlTemplate": "craftdocs://openByQuery?query={{query}}"
         },
         {
           "id": "new-document",
@@ -40,7 +40,7 @@
           "aliases": ["create", "new", "doc"],
           "icon": "sf:doc.badge.plus",
           "acceptsFreeText": true,
-          "urlTemplate": "craftdocs://createdocument?title={query}"
+          "urlTemplate": "craftdocs://createdocument?title={{query}}"
         },
         {
           "id": "open",

@@ -1,7 +1,7 @@
 {
   "id": "logseq",
   "name": "Logseq",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open Logseq, jump to today's journal, quick-capture blocks, or search Markdown pages in your local graph.",
   "author": "Flit",
   "category": "Productivity",
@@ -71,7 +71,7 @@
           "aliases": ["capture", "add", "append"],
           "icon": "sf:plus.bubble",
           "acceptsFreeText": true,
-          "urlTemplate": "logseq://x-callback-url/quickCapture?append=true&content={query}"
+          "urlTemplate": "logseq://x-callback-url/quickCapture?append=true&content={{query}}"
         }
       ]
     }

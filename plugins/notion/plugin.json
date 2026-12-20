@@ -1,7 +1,7 @@
 {
   "id": "notion",
   "name": "Notion",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open Notion, create a new page, or search your workspace on the web.",
   "author": "Flit",
   "category": "Productivity",
@@ -39,7 +39,7 @@
           "aliases": ["find"],
           "icon": "sf:magnifyingglass",
           "acceptsFreeText": true,
-          "urlTemplate": "https://www.notion.so/search?q={query}"
+          "urlTemplate": "https://www.notion.so/search?q={{query}}"
         },
         {
           "id": "open-web",

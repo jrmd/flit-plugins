@@ -1,7 +1,7 @@
 {
   "id": "bear",
   "name": "Bear",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search notes, create new notes, and jump to Today, Todo, or Untagged views in Bear.",
   "author": "Flit",
   "category": "Productivity",
@@ -23,7 +23,7 @@
           "aliases": ["find", "search"],
           "icon": "sf:magnifyingglass",
           "acceptsFreeText": true,
-          "urlTemplate": "bear://x-callback-url/search?term={query}"
+          "urlTemplate": "bear://x-callback-url/search?term={{query}}"
         },
         {
           "id": "new-note",
@@ -33,7 +33,7 @@
           "icon": "sf:square.and.pencil",
           "acceptsFreeText": true,
           "promoteToRoot": true,
-          "urlTemplate": "bear://x-callback-url/create?title={query}"
+          "urlTemplate": "bear://x-callback-url/create?title={{query}}"
         },
         {
           "id": "today",

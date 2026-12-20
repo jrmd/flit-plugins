@@ -1,7 +1,7 @@
 {
   "id": "calendar-links",
   "name": "Calendar Links",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open Apple Calendar, create a Google Calendar event, or jump to Outlook Calendar.",
   "author": "Flit",
   "category": "Productivity",
@@ -31,7 +31,7 @@
           "aliases": ["gcal", "new", "event", "meet"],
           "icon": "sf:calendar.badge.plus",
           "acceptsFreeText": true,
-          "urlTemplate": "https://calendar.google.com/calendar/r/eventedit?text={query}"
+          "urlTemplate": "https://calendar.google.com/calendar/r/eventedit?text={{query}}"
         },
         {
           "id": "google-calendar",
@@ -56,7 +56,7 @@
           "aliases": ["outlook", "new", "event"],
           "icon": "sf:calendar.badge.plus",
           "acceptsFreeText": true,
-          "urlTemplate": "https://outlook.office.com/calendar/0/deeplink/compose?subject={query}"
+          "urlTemplate": "https://outlook.office.com/calendar/0/deeplink/compose?subject={{query}}"
         }
       ]
     }

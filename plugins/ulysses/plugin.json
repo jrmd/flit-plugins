@@ -1,7 +1,7 @@
 {
   "id": "ulysses",
   "name": "Ulysses",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open your Ulysses library, create a new sheet, search writing, or reopen recent sheets.",
   "author": "Flit",
   "category": "Productivity",
@@ -31,7 +31,7 @@
           "aliases": ["create", "new", "write"],
           "icon": "sf:square.and.pencil",
           "acceptsFreeText": true,
-          "urlTemplate": "ulysses://x-callback-url/new-sheet?text={query}"
+          "urlTemplate": "ulysses://x-callback-url/new-sheet?text={{query}}"
         },
         {
           "id": "search",
@@ -40,7 +40,7 @@
           "aliases": ["find"],
           "icon": "sf:magnifyingglass",
           "acceptsFreeText": true,
-          "urlTemplate": "ulysses://x-callback-url/search?query={query}"
+          "urlTemplate": "ulysses://x-callback-url/search?query={{query}}"
         },
         {
           "id": "recent",

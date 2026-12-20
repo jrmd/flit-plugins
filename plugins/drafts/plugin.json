@@ -1,7 +1,7 @@
 {
   "id": "drafts",
   "name": "Drafts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open Drafts, quickly create a new draft, search notes, or jump to Inbox and Flagged.",
   "author": "Flit",
   "category": "Productivity",
@@ -31,7 +31,7 @@
           "aliases": ["new", "add", "capture"],
           "icon": "sf:square.and.pencil",
           "acceptsFreeText": true,
-          "urlTemplate": "drafts://x-callback-url/create?text={query}"
+          "urlTemplate": "drafts://x-callback-url/create?text={{query}}"
         },
         {
           "id": "search",
@@ -40,7 +40,7 @@
           "aliases": ["find"],
           "icon": "sf:magnifyingglass",
           "acceptsFreeText": true,
-          "urlTemplate": "drafts://x-callback-url/search?query={query}"
+          "urlTemplate": "drafts://x-callback-url/search?query={{query}}"
         },
         {
           "id": "inbox",

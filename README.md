@@ -29,7 +29,7 @@ See [`schema/plugin.schema.json`](./schema/plugin.schema.json) for the full mani
     {
       "id": "my-plugin",
       "title": "My Plugin",
-      "urlTemplate": "https://example.com/search?q={query}",
+      "urlTemplate": "https://example.com/search?q={{query}}",
       "acceptsFreeText": true
     }
   ]

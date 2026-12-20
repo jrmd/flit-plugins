@@ -98,6 +98,18 @@ function computeBundleSHA256(pluginDir, sortedRelFiles) {
   return hash.digest("hex");
 }
 
+const SINGLE_BRACE_PLACEHOLDER_RE = /(?<!\{)\{(?:query|settings\.[^}]+|item\.[^}]+)\}(?!\})/;
+
+function validateURLTemplate(template, ctx, errors) {
+  if (typeof template !== "string") {
+    errors.push(`${ctx}.urlTemplate must be a string`);
+    return;
+  }
+  if (SINGLE_BRACE_PLACEHOLDER_RE.test(template)) {
+    errors.push(`${ctx}.urlTemplate uses single-brace placeholder; use double braces ({{query}}, {{settings.<key>}}, {{item.<field>}})`);
+  }
+}
+
 function validateFormSpec(form, ctx, errors) {
   if (!form || typeof form !== "object") {
     errors.push(`${ctx}: form must be an object`);
@@ -345,6 +357,9 @@ function validatePluginDir(folderName, seenIDs) {
             if (sub.form !== undefined) {
               validateFormSpec(sub.form, subCtx, errors);
             }
+            if (sub.urlTemplate !== undefined) {
+              validateURLTemplate(sub.urlTemplate, subCtx, errors);
+            }
             if (!sub.urlTemplate && !hasEntry && !sub.form) {
               errors.push(`${subCtx}: must declare urlTemplate, form, or plugin entry JS`);
             }
@@ -352,6 +367,9 @@ function validatePluginDir(folderName, seenIDs) {
         }
       } else if (!action.urlTemplate && !hasEntry) {
         errors.push(`${aCtx}: must declare urlTemplate, subActions, or plugin entry JS`);
+      }
+      if (action.urlTemplate !== undefined) {
+        validateURLTemplate(action.urlTemplate, aCtx, errors);
       }
     }
   }

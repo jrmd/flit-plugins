@@ -1,7 +1,7 @@
 {
   "id": "things",
   "name": "Things",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Jump to Today, Inbox, Anytime, Upcoming, or Logbook, and quickly add tasks to Things 3.",
   "author": "Flit",
   "category": "Productivity",
@@ -65,7 +65,7 @@
           "icon": "sf:plus.circle.fill",
           "acceptsFreeText": true,
           "promoteToRoot": true,
-          "urlTemplate": "things:///add?title={query}"
+          "urlTemplate": "things:///add?title={{query}}"
         }
       ]
     }
