@@ -1,36 +1,67 @@
 {
   "id": "uuid-hash",
-  "name": "UUID & Text Utilities",
-  "version": "1.0.0",
-  "description": "Pure offline zero-permission utilities: generate UUID v4, format ISO/Unix timestamps, slugify text, Base64 encode/decode, and URL encode/decode.",
+  "name": "Dev Utils",
+  "version": "1.1.0",
+  "description": "Offline developer utilities: generate UUID v4 & v7, cryptographic secrets (128/256/512-bit, API keys, passwords), timestamps, slugs, Base64, and URL tools with one-key copy.",
   "author": "Flit",
   "category": "Utilities",
-  "icon": "sf:number.square.fill:#10B981",
+  "icon": "sf:wrench.and.screwdriver.fill:#10B981",
   "entry": "main.js",
   "homepage": "https://github.com/jrmd/flit-plugins/tree/main/plugins/uuid-hash",
-  "permissions": [],
+  "permissions": [
+    "clipboard:write",
+    "paste"
+  ],
   "actions": [
     {
-      "id": "uuid-hash",
-      "title": "UUID & Text Utilities",
-      "aliases": ["uuid", "timestamp", "slugify", "base64", "url encode"],
-      "subtitle": "Offline UUID, Timestamp, Slugify, Base64 & URL tools",
-      "icon": "sf:number.square.fill:#10B981",
+      "id": "dev-utils",
+      "title": "Dev Utils",
+      "aliases": ["dev", "utils", "uuid", "secret", "token", "timestamp", "slugify", "base64", "url"],
+      "subtitle": "UUIDs, secrets, timestamps, slugs, Base64 & URL tools",
+      "icon": "sf:wrench.and.screwdriver.fill:#10B981",
       "placeholder": "Choose utility...",
       "subActions": [
         {
           "id": "uuid",
-          "title": "Generate UUID v4",
-          "subtitle": "Generate random RFC 4122 v4 UUIDs offline",
-          "aliases": ["uuid", "uuid4", "guid"],
+          "title": "UUID",
+          "subtitle": "Generate & copy UUID v4 and v7 (filter v4, v7, or batch count)",
+          "aliases": ["uuid", "guid", "uuid4", "uuid7", "uuid v4", "uuid v7"],
           "icon": "sf:key.fill:#10B981",
           "hasItems": true,
           "promoteToRoot": true,
           "view": "listWithPreview"
         },
         {
+          "id": "quick-uuid-v4",
+          "title": "UUID v4 (Copy)",
+          "subtitle": "Instantly generate and copy a fresh UUID v4",
+          "aliases": ["uuid4", "v4", "copy uuid", "new uuid", "guid"],
+          "icon": "sf:bolt.fill:#10B981",
+          "hasItems": false,
+          "promoteToRoot": true
+        },
+        {
+          "id": "quick-uuid-v7",
+          "title": "UUID v7 (Copy)",
+          "subtitle": "Instantly generate and copy a time-ordered UUID v7",
+          "aliases": ["uuid7", "v7", "copy uuid7", "new uuid7"],
+          "icon": "sf:bolt.fill:#10B981",
+          "hasItems": false,
+          "promoteToRoot": true
+        },
+        {
+          "id": "secrets",
+          "title": "Generate Secret",
+          "subtitle": "128/256/512-bit secrets, API keys, NanoID & passwords",
+          "aliases": ["secret", "secrets", "token", "keygen", "128bit", "256bit", "512bit", "api key", "password", "nanoid"],
+          "icon": "sf:lock.shield.fill:#10B981",
+          "hasItems": true,
+          "promoteToRoot": true,
+          "view": "listWithPreview"
+        },
+        {
           "id": "timestamp",
-          "title": "Timestamp (ISO / Unix)",
+          "title": "Timestamp",
           "subtitle": "Current time or parse a Unix/ISO timestamp",
           "aliases": ["ts", "unix", "iso", "epoch", "now"],
           "icon": "sf:clock.fill:#10B981",
@@ -39,9 +70,9 @@
         },
         {
           "id": "slugify",
-          "title": "Slugify Text",
-          "subtitle": "Convert text to kebab, snake, camel, or Pascal case",
-          "aliases": ["slug", "kebab", "snake", "camel"],
+          "title": "Slugify",
+          "subtitle": "Convert text to kebab, snake, camel, Pascal, or CONSTANT case",
+          "aliases": ["slug", "kebab", "snake", "camel", "pascal"],
           "icon": "sf:textformat.abc:#10B981",
           "hasItems": true,
           "view": "listWithPreview"

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T21:42:14.973Z",
+  "generatedAt": "2026-12-21T16:03:26.052Z",
   "baseURL": "https://raw.githubusercontent.com/jrmd/flit-plugins/main",
   "plugins": [
     {
@@ -566,22 +566,28 @@
     },
     {
       "id": "uuid-hash",
-      "name": "UUID & Text Utilities",
-      "version": "1.0.0",
-      "description": "Pure offline zero-permission utilities: generate UUID v4, format ISO/Unix timestamps, slugify text, Base64 encode/decode, and URL encode/decode.",
+      "name": "Dev Utils",
+      "version": "1.1.0",
+      "description": "Offline developer utilities: generate UUID v4 & v7, cryptographic secrets (128/256/512-bit, API keys, passwords), timestamps, slugs, Base64, and URL tools with one-key copy.",
       "author": "Flit",
       "category": "Utilities",
-      "icon": "sf:number.square.fill:#10B981",
-      "permissions": [],
-      "sha256": "e9b0a4a9dff324d100a2dae8ed13ff824d09dc1abd8b76f8f11265ac8da599b6",
+      "icon": "sf:wrench.and.screwdriver.fill:#10B981",
+      "permissions": [
+        "clipboard:write",
+        "paste"
+      ],
+      "sha256": "6567d7d344aba9791dbd0793c70171ce5b8744eb76397aa545a2122a6fdcfcf4",
       "files": {
         "main.js": "plugins/uuid-hash/main.js",
         "plugin.json": "plugins/uuid-hash/plugin.json"
       },
       "actions": [
-        "Generate UUID v4",
-        "Timestamp (ISO / Unix)",
-        "Slugify Text",
+        "UUID",
+        "UUID v4 (Copy)",
+        "UUID v7 (Copy)",
+        "Generate Secret",
+        "Timestamp",
+        "Slugify",
         "Base64 Encode",
         "Base64 Decode",
         "URL Encode",
@@ -589,7 +595,7 @@
       ],
       "hasJS": true,
       "homepage": "https://github.com/jrmd/flit-plugins/tree/main/plugins/uuid-hash",
-      "updatedAt": "2026-12-20T18:57:42.766Z"
+      "updatedAt": "2026-12-21T16:03:00.252Z"
     }
   ]
 }
